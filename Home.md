@@ -1,1 +1,1 @@
-Welcome to the Custom Energy Bars wiki!  Here you will learn each feature and how they work to create your own custom energy bar for Beat Saber.
+Welcome to the Custom Energy Bars wiki!  Here you will learn each feature and how they work to create your own custom energy bar for Beat Saber.  To get started, click on the [Getting Started](https://github.com/ckosmic/CustomEnergyBars/wiki/Getting-Started) page in the sidebar.
