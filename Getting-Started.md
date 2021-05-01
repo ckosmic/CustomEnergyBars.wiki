@@ -47,6 +47,9 @@ The `AnimationEventHandler` script is very similar to the `AnimatorEventHandler`
 
 To use this script, attach it to a GameObject and assign an Animation component.  On your `EventManager`, drag the GameObject that contains the `AnimationEventHandler` script onto any of the events and choose either "AnimationEventHandler.Play" or "AnimationEventHandler.StopAndPlay".  Type in the AnimationClip name that you have put inside the Animation component's Animations array.  The difference between `Play` and `StopAndPlay` is that Play works similarly to an Animator in that it will wait for the previous animation to end before it plays the next one while `StopAndPlay` will stop the current animation and play the next one immediately.
 
+![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimationEventHandler1.png)
+![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimationEventHandler2.png)
+
 ## EnergyText
 The `EnergyText` script is used for text-based health readings.  To use this script, attach it to any TextMeshProUGUI GameObject.  Choose whether you want to display the energy as a percent or decimal (0.00-1.00).  The Formatted String text box is where you will write how you want it to be displayed.  For example, you can type `Energy: {0}` into the Formatted String box and it will display as "Energy: 50%".  The "{0}" gets replaced by the energy value.  Another example: `Ni {0} ce` will display as "Ni 0.69 ce".
 
