@@ -6,7 +6,7 @@ Custom Energy Bars consist of two main scripts: `EnergyBarDescriptor` and `Event
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/EnergyBarDescriptor.png)
 
 ## StandardBar, 1LifeBar, and 4LifeBar GameObjects
-If you expand the CustomEnergyBar>Canvas object, you'll see three objects named "StandardBar", "4LifeBar, and "1LifeBar".  These all house different styles of energy bars.  StandardBar being your default energy bar seen when you play with no modifiers.  4LifeBar being for the four-life battery life modifier.  And 1LifeBar being for the one-life instant fail modifier.  NOTE: You aren't required to make a 4LifeBar and 1LifeBar energy bar, and instead the StandardBar will be used whether you choose a "battery life" modifier or not, however, for completeness of your energy bar, it's recommended to make them anyway.
+If you expand the CustomEnergyBar>Canvas objects, you'll see three objects named "StandardBar", "4LifeBar, and "1LifeBar".  These all house different styles of energy bars.  StandardBar being your default energy bar seen when you play with no modifiers.  4LifeBar being for the four-life battery life modifier.  And 1LifeBar being for the one-life instant fail modifier.  NOTE: You aren't required to make a 4LifeBar and 1LifeBar energy bar, and instead the StandardBar will be used whether you choose a "battery life" modifier or not, however, for completeness of your energy bar, it's recommended to make them anyway.
 
 These GameObjects (StandardBar, 4LifeBar, 1LifeBar) must have these exact names for it to work in Beat Saber.  Also, if let's say a 3 life modifier came out, you can make a 3LifeBar GameObject and it will work as expected.  The battery life bars are made to be future proof in that sense.
 
