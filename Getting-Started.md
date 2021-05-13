@@ -31,6 +31,8 @@ The two battery life events (`OnBatteryLivesIncreased()` and `OnBatteryLivesDecr
 
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/BatteryEvents.png)
 
+These two events can also be used with a StandardBar.  For example, for a LEGO Star Wars health bar that consists of four hearts.  The left-most heart object would be placed into Element 0 while the right-most heart would be placed in Element 3.  This makes sectioned health bars a lot easier to work with as you won't have to do things like creating animations for each health state or a shader, instead you can simply activate/deactivate the health sections based on how much health is left.
+
 # Other Scripts
 While the `EnergyBarDescriptor` and `EventManager` scripts are important for defining how your energy bar works in Beat Saber, there are still some scripts to take a look at to help you make a great custom energy bar.
 
