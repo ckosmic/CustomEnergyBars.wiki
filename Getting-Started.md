@@ -33,6 +33,8 @@ The two battery life events (`OnBatteryLivesIncreased()` and `OnBatteryLivesDecr
 
 These two events can also be used with a StandardBar.  For example, for a LEGO Star Wars health bar that consists of four hearts.  The left-most heart object would be placed into Element 0 while the right-most heart would be placed in Element 3.  This makes sectioned health bars a lot easier to work with as you won't have to do things like creating animations for each health state or a shader, instead you can simply activate/deactivate the health sections based on how much health is left.
 
+In the `EventManager`, you will also notice a boolean labeled "Deactivate On Energy Reached Zero".  When checked, the energy bar will automatically deactivate once the player's energy reaches zero.  Turn this off if you want to do anything before the energy bar disappears, like playing a sound effect for example.  You will however have to deactivate the bar yourself through OnEnergyReachedZero or an animation.
+
 # Other Scripts
 While the `EnergyBarDescriptor` and `EventManager` scripts are important for defining how your energy bar works in Beat Saber, there are still some scripts to take a look at to help you make a great custom energy bar.
 
