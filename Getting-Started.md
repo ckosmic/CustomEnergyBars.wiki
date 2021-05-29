@@ -43,6 +43,8 @@ The `AnimatorEventHandler` script is used to modify an Animator's parameters thr
 
 To use this script, attach the `AnimatorEventHandler` script to a GameObject and assign an Animator that contains a float parameter.  Type the float parameter's name into the "Parameter Name" text box in the `AnimatorEventHandler` component.  In your `EventManager`, drag the GameObject that contains the `AnimatorEventHandler` component onto `OnEnergyChanged(Single)` and choose "AnimatorEventHandler.SetFloat".  Then in-game, the animator parameter will change based on the player's energy.
 
+You will also notice a boolean labeled "Lerp Float Value".  Assuming your animator parameter is a float, instead of immediately setting the parameter to a value, it will instead linearly interpolate to that value depending on the "Lerp Speed" that you set.
+
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimatorEventHandler1.png)
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimatorEventHandler2.png)
 
