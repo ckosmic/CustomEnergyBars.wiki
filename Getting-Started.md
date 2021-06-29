@@ -56,6 +56,9 @@ To use this script, attach it to a GameObject and assign an Animation component.
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimationEventHandler1.png)
 ![](https://github.com/ckosmic/CustomEnergyBars/blob/master/Resources/Images/AnimationEventHandler2.png)
 
+## MaterialEventHandler
+The `MaterialEventHandler` component is used for controlling shader properties on specific materials in your project.  It works very similarly to the `AnimatorEventHandler` where you input a property name (for example: `_Color` or `_Fade`), choose an interpolation curve if necessary, and assign a material to the handler.
+
 ## EnergyText
 The `EnergyText` script is used for text-based energy readings.  To use this script, attach it to any TextMeshProUGUI GameObject.  Choose whether you want to display the energy as a percent, decimal (0.00-1.00), or a battery life value.  The Formatted String text box is where you will write how you want it to be displayed.  For example, you can type `Energy: {0}` into the Formatted String box and it will display as "Energy: 50%".  The "{0}" gets replaced by the energy value.  Another example: `Ni {0} ce` will display as "Ni 0.69 ce".  The "Battery Lives" field is used for the "Battery" display type which is where you must input the number of battery lives of the bar you're editing for it to work properly.
 
